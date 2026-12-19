@@ -302,6 +302,13 @@ header a { color: #e3e8f6; font-weight: 470 }
   .hero .acoes { gap: 12px }
   .hero .botao { padding-inline: 13px }
 }
+@media(max-width:359px) {
+  header .barra { width: 94%; gap: 6px }
+  header .marca { font-size: 17px; gap: 5px }
+  header .marca svg { width: 22px }
+  .barra .contato-link span { padding-inline: 9px }
+  .barra .menu-btn { margin-right: -7px }
+}
 @media(min-width:1101px) {
   .abertura { padding-block: clamp(64px,5.7vw,100px) clamp(80px,6.1vw,106px) }
   .vitrine { width: 105%; margin-left: -1% }
