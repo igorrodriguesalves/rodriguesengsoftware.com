@@ -57,13 +57,12 @@
 .bi-guia{stroke:#9aa5cc;stroke-dasharray:3 3;transition:opacity .3s}
 .bi-pt{stroke:#fff;stroke-width:2;transition:opacity .3s}
 .bi-pt-p{fill:#3b4fd8}.bi-pt-r{fill:#d99a00}
-.bi-ros{display:flex;align-items:center;gap:16px;height:150px}
-.bi-rn{font:800 24px Inter,system-ui,sans-serif;fill:#16204a}
+.bi-ros{display:flex;align-items:center;gap:8px;height:150px}
+.bi-rn{font:800 16px Inter,system-ui,sans-serif;fill:#16204a}
 .bi-rl{list-style:none;margin:0;padding:0;display:grid;gap:2px;flex:1;font-size:11.5px;font-weight:500}
-.bi-rl button{display:flex;align-items:center;gap:7px;width:100%;min-height:33px;text-align:left}
+.bi-rl button{display:flex;align-items:center;gap:4px;width:100%;min-height:33px;text-align:left}
 .bi-rl b{margin-left:auto;font-variant-numeric:tabular-nums}
-.bi-far{width:12px;height:12px;flex:none}
-.bi-ok{fill:#1f9d62}.bi-at{fill:#d99a00}.bi-ar{fill:#e8452c}.bi-co{fill:#3b4fd8}
+.bi-ponto{width:9px;height:9px;flex:none;border-radius:50%}
 .bi-tb{width:100%;border-collapse:collapse;font-size:11.5px}
 .bi-tb th{text-align:left;font-weight:600;color:#5d6890;font-size:10.5px;height:22px;border-bottom:1px solid #e1e7f7;padding:0 10px 0 0}
 .bi-tb td{height:26px;border-bottom:1px solid #eef1fa;padding:0 10px 0 0;white-space:nowrap}
@@ -127,7 +126,7 @@
   .bi-mk { gap: 6px }
   .bi-mk .bi-kpi { display: block; padding: 10px 6px }
   .bi-mk .bi-ki { display: none }
-  .bi-mk .bi-kl { white-space: normal; display: block; min-height: 2.7em }
+  .bi-mk .bi-kl { white-space: normal; display: block; min-height: 1.5em }
   .bi-mk .bi-kv { display: block; font-size: clamp(16px,4.4vw,21px) }
 
 }
@@ -153,7 +152,7 @@
 .bi-comparar:is(:focus-visible,[aria-pressed=true])::after { content: attr(data-meta) }
 @media(hover:hover) { .bi-comparar:hover::after { content: attr(data-meta) } }
 .bi-mk .bi-comparar::after { inset: auto 3px 1px 5px; font-size: 11px; min-height: 29px; display: flex; align-items: center }
-.bi-mk .bi-kd { min-height: 28px }
+.bi-mk .bi-kd { min-height: 20px }
 .bi-tipos { display: flex; align-items: center; gap: 18px; margin-bottom: 12px; border-bottom: 1px solid #e6eaf7 }
 .bi-tipos button { min-height: 44px; font-weight: 600; font-size: 14px; color: #536187; border-bottom: 2px solid transparent }
 .bi-tipos button[aria-pressed=true] { color: #1c368e; border-color: #365acf }
@@ -167,6 +166,8 @@
   .bi-tipos { gap: 11px }
   .bi-tipos button, .bi-complemento .bi-rl { font-size: 12px }
   .bi-complemento .bi-ros { gap: 6px }
+  .bi-complemento .bi-ros > svg { width: 39% }
+  .bi-mt .bi-mi { font-size: 13px }
 }
 .bi-kpi:has(.bi-comparar:is(:focus-visible,[aria-pressed=true])) .bi-kd { visibility: hidden }
 @media (hover:hover) { .bi-kpi:has(.bi-comparar:hover) .bi-kd { visibility: hidden } }
@@ -202,3 +203,11 @@
   .bi-grp:nth-child(2) button { flex: auto }
   .meses select { max-width: 30vw }
 }
+
+.bi-ros > svg { flex: none }
+.bi-mt .bi-mg .bi-ct { height: auto; row-gap: 7px }
+.bi-top { margin-top: 5px }
+.bi-mi .bi-st { font-variant-numeric: tabular-nums }
+.bi-kpi.bi-alto .bi-sp { width: 45px; right: 8px }
+.bi-mt .bi-ml .bi-mi .bi-min { white-space: normal }
+.bi-tb .bi-pb { width: 80px }

@@ -2,32 +2,32 @@
  <rect width="960" height="680" fill="#f1f4fa"/>
  <path d="M0 0H960V83H0Z" fill="#fff"/>
  <g transform="translate(32 20)"><rect width="42" height="42" rx="9" fill="#132a58"/><path d="M12 31V22M21 31V10M30 31V16" stroke="#f7e463" stroke-width="5"/></g>
- <text x="92" y="51" font-weight="bold" font-size="28">Carteira de projetos</text>
+ <text x="92" y="51" font-weight="bold" font-size="28">E-commerce</text>
  <text x="486" y="48" fill="#62708a" font-size="17">Painel demonstrativo, com dados fictícios</text><text x="874" y="49" font-size="19" font-weight="bold">2026</text>
  <rect x="26" y="108" width="908" height="118" rx="15" fill="white"/>
  <path d="M356 128V206M656 128V206" stroke="#dee4ee" stroke-width="2"/>
- <g font-size="19" fill="#51627d"><text x="119" y="147">Investimento realizado</text><text x="392" y="147">Projetos no prazo</text><text x="693" y="147">Avanço físico</text></g>
- <g font-size="38" font-weight="bold" letter-spacing="-1"><text x="119" y="195" font-size="32">R$ 47,70 MM</text><text x="392" y="195">75%</text><text x="693" y="195">71,9%</text></g>
+ <g font-size="19" fill="#51627d"><text x="119" y="147">Receita</text><text x="392" y="147">Pedidos pagos</text><text x="693" y="147">Ticket médio</text></g>
+ <g font-size="38" font-weight="bold" letter-spacing="-1"><text x="119" y="195" font-size="32">R$ 32,55 MM</text><text x="392" y="195">92.646</text><text x="693" y="195">R$ 351,28</text></g>
  <rect x="26" y="247" width="580" height="407" rx="15" fill="white"/>
  <rect x="626" y="247" width="308" height="407" rx="15" fill="white"/>
- <g font-size="21" font-weight="bold"><text x="177" y="292">Investimento por mês</text><text x="655" y="292">Projetos por status</text></g>
- <g font-size="16" fill="#51627d"><circle cx="185" cy="325" r="7" fill="#365acf"/><text x="202" y="331">Previsto</text><circle cx="292" cy="325" r="7" fill="#30bbba"/><text x="308" y="331">Realizado</text><text x="502" y="331">R$ MM</text></g>
+ <g font-size="21" font-weight="bold"><text x="177" y="292">Receita por mês</text><text x="655" y="292">Formas de pagamento</text></g>
+ <g font-size="16" fill="#51627d"><circle cx="185" cy="325" r="7" fill="#365acf"/><text x="202" y="331">Meta</text><circle cx="292" cy="325" r="7" fill="#30bbba"/><text x="308" y="331">Receita</text><text x="502" y="331">R$ MM</text></g>
  <path d="M83 365H573M83 442H573M83 519H573M83 596H573" stroke="#d5dce9" stroke-width="1.6" stroke-dasharray="5 4"/>
  <g fill="#62708a" font-size="16"><text x="54" y="371">6</text><text x="54" y="448">4</text><text x="54" y="525">2</text><text x="54" y="602">0</text></g>
-<rect x="88" y="502" width="13" height="94" fill="#365acf" rx="3"/><rect x="103" y="498" width="13" height="98" fill="#30bbba" rx="3"/><text x="102" y="622" text-anchor="middle" fill="#586988" font-size="15">Jan</text>
-<rect x="129" y="484" width="13" height="112" fill="#365acf" rx="3"/><rect x="144" y="497" width="13" height="99" fill="#30bbba" rx="3"/><text x="143" y="622" text-anchor="middle" fill="#586988" font-size="15">Fev</text>
-<rect x="170" y="466" width="13" height="130" fill="#365acf" rx="3"/><rect x="185" y="473" width="13" height="123" fill="#30bbba" rx="3"/><text x="184" y="622" text-anchor="middle" fill="#586988" font-size="15">Mar</text>
-<rect x="211" y="428" width="13" height="168" fill="#365acf" rx="3"/><rect x="226" y="424" width="13" height="172" fill="#30bbba" rx="3"/><text x="225" y="622" text-anchor="middle" fill="#586988" font-size="15">Abr</text>
-<rect x="252" y="413" width="13" height="183" fill="#365acf" rx="3"/><rect x="267" y="416" width="13" height="180" fill="#30bbba" rx="3"/><text x="266" y="622" text-anchor="middle" fill="#586988" font-size="15">Mai</text>
-<rect x="293" y="395" width="13" height="201" fill="#365acf" rx="3"/><rect x="308" y="404" width="13" height="192" fill="#30bbba" rx="3"/><text x="307" y="622" text-anchor="middle" fill="#586988" font-size="15">Jun</text>
-<rect x="334" y="387" width="13" height="209" fill="#365acf" rx="3"/><rect x="349" y="394" width="13" height="202" fill="#30bbba" rx="3"/><text x="348" y="622" text-anchor="middle" fill="#586988" font-size="15">Jul</text>
-<rect x="375" y="409" width="13" height="187" fill="#365acf" rx="3"/><rect x="390" y="428" width="13" height="168" fill="#30bbba" rx="3"/><text x="389" y="622" text-anchor="middle" fill="#586988" font-size="15">Ago</text>
-<rect x="416" y="421" width="13" height="175" fill="#365acf" rx="3"/><rect x="431" y="426" width="13" height="170" fill="#30bbba" rx="3"/><text x="430" y="622" text-anchor="middle" fill="#586988" font-size="15">Set</text>
-<rect x="457" y="424" width="13" height="172" fill="#365acf" rx="3"/><rect x="472" y="431" width="13" height="165" fill="#30bbba" rx="3"/><text x="471" y="622" text-anchor="middle" fill="#586988" font-size="15">Out</text>
-<rect x="498" y="436" width="13" height="160" fill="#365acf" rx="3"/><rect x="513" y="444" width="13" height="152" fill="#30bbba" rx="3"/><text x="512" y="622" text-anchor="middle" fill="#586988" font-size="15">Nov</text>
-<rect x="539" y="470" width="13" height="126" fill="#365acf" rx="3"/><rect x="554" y="481" width="13" height="115" fill="#30bbba" rx="3"/><text x="553" y="622" text-anchor="middle" fill="#586988" font-size="15">Dez</text>
-<g transform="translate(780 422)"><circle r="85" fill="none" stroke="#365acf" stroke-width="32" transform="rotate(-90.0)" stroke-dasharray="330.8 534"/><circle cx="-116" cy="142" r="7" fill="#365acf"/><text x="-101" y="148" font-size="16" fill="#51627d">Em dia</text>
-<circle r="85" fill="none" stroke="#f6bf43" stroke-width="32" transform="rotate(135.0)" stroke-dasharray="80.4 534"/><circle cx="16" cy="142" r="7" fill="#f6bf43"/><text x="31" y="148" font-size="16" fill="#51627d">Atenção</text>
-<circle r="85" fill="none" stroke="#fd8056" stroke-width="32" transform="rotate(191.25)" stroke-dasharray="47.1 534"/><circle cx="-116" cy="174" r="7" fill="#fd8056"/><text x="-101" y="180" font-size="16" fill="#51627d">Atrasados</text>
-<circle r="85" fill="none" stroke="#30bbba" stroke-width="32" transform="rotate(225.0)" stroke-dasharray="63.8 534"/><circle cx="16" cy="174" r="7" fill="#30bbba"/><text x="31" y="180" font-size="16" fill="#51627d">Concluídos</text>
-<text text-anchor="middle" font-size="43" font-weight="bold" y="7">32</text><text text-anchor="middle" font-size="16" y="31">Projetos</text></g></svg>
+<rect x="88" y="519" width="13" height="77" fill="#365acf" rx="3"/><rect x="103" y="520" width="13" height="76" fill="#30bbba" rx="3"/><text x="102" y="622" text-anchor="middle" fill="#586988" font-size="15">Jan</text>
+<rect x="129" y="528" width="13" height="68" fill="#365acf" rx="3"/><rect x="144" y="521" width="13" height="75" fill="#30bbba" rx="3"/><text x="143" y="622" text-anchor="middle" fill="#586988" font-size="15">Fev</text>
+<rect x="170" y="507" width="13" height="89" fill="#365acf" rx="3"/><rect x="185" y="505" width="13" height="91" fill="#30bbba" rx="3"/><text x="184" y="622" text-anchor="middle" fill="#586988" font-size="15">Mar</text>
+<rect x="211" y="513" width="13" height="83" fill="#365acf" rx="3"/><rect x="226" y="515" width="13" height="81" fill="#30bbba" rx="3"/><text x="225" y="622" text-anchor="middle" fill="#586988" font-size="15">Abr</text>
+<rect x="252" y="494" width="13" height="102" fill="#365acf" rx="3"/><rect x="267" y="486" width="13" height="110" fill="#30bbba" rx="3"/><text x="266" y="622" text-anchor="middle" fill="#586988" font-size="15">Mai</text>
+<rect x="293" y="497" width="13" height="99" fill="#365acf" rx="3"/><rect x="308" y="497" width="13" height="99" fill="#30bbba" rx="3"/><text x="307" y="622" text-anchor="middle" fill="#586988" font-size="15">Jun</text>
+<rect x="334" y="510" width="13" height="86" fill="#365acf" rx="3"/><rect x="349" y="517" width="13" height="79" fill="#30bbba" rx="3"/><text x="348" y="622" text-anchor="middle" fill="#586988" font-size="15">Jul</text>
+<rect x="375" y="499" width="13" height="97" fill="#365acf" rx="3"/><rect x="390" y="501" width="13" height="95" fill="#30bbba" rx="3"/><text x="389" y="622" text-anchor="middle" fill="#586988" font-size="15">Ago</text>
+<rect x="416" y="504" width="13" height="92" fill="#365acf" rx="3"/><rect x="431" y="494" width="13" height="102" fill="#30bbba" rx="3"/><text x="430" y="622" text-anchor="middle" fill="#586988" font-size="15">Set</text>
+<rect x="457" y="491" width="13" height="105" fill="#365acf" rx="3"/><rect x="472" y="491" width="13" height="105" fill="#30bbba" rx="3"/><text x="471" y="622" text-anchor="middle" fill="#586988" font-size="15">Out</text>
+<rect x="498" y="421" width="13" height="175" fill="#365acf" rx="3"/><rect x="513" y="413" width="13" height="183" fill="#30bbba" rx="3"/><text x="512" y="622" text-anchor="middle" fill="#586988" font-size="15">Nov</text>
+<rect x="539" y="458" width="13" height="138" fill="#365acf" rx="3"/><rect x="554" y="439" width="13" height="157" fill="#30bbba" rx="3"/><text x="553" y="622" text-anchor="middle" fill="#586988" font-size="15">Dez</text>
+<g transform="translate(780 422)"><circle r="85" fill="none" stroke="#1f9d62" stroke-width="32" transform="rotate(-90.00)" stroke-dasharray="231.27 535"/><circle cx="-116" cy="142" r="7" fill="#1f9d62"/><text x="-101" y="148" font-size="16" fill="#51627d">Pix</text>
+<circle r="85" fill="none" stroke="#3b4fd8" stroke-width="32" transform="rotate(67.91)" stroke-dasharray="215.48 535"/><circle cx="16" cy="142" r="7" fill="#3b4fd8"/><text x="31" y="148" font-size="16" fill="#51627d">Crédito</text>
+<circle r="85" fill="none" stroke="#d99a00" stroke-width="32" transform="rotate(215.18)" stroke-dasharray="42.03 535"/><circle cx="-116" cy="174" r="7" fill="#d99a00"/><text x="-101" y="180" font-size="16" fill="#51627d">Boleto</text>
+<circle r="85" fill="none" stroke="#e8452c" stroke-width="32" transform="rotate(245.54)" stroke-dasharray="33.29 535"/><circle cx="16" cy="174" r="7" fill="#e8452c"/><text x="31" y="180" font-size="16" fill="#51627d">Débito</text>
+<text text-anchor="middle" font-size="33" font-weight="bold" y="7">92.646</text><text text-anchor="middle" font-size="16" y="31">Pedidos</text></g></svg>

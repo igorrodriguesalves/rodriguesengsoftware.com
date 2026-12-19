@@ -81,16 +81,16 @@
         <a class="link" href="#servicos">Ver serviços <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></a>
       </div>
     </div>
-    <figure class="vitrine" aria-label="Exemplos de trabalho. Tela de treino do Firme e painel de projetos com dados fictícios.">
+    <figure class="vitrine" aria-label="Exemplos de trabalho. Tela de treino do Firme e painel de e-commerce com dados fictícios.">
       <div class="tablet">
-        <img src="img/painel.svg" width="960" height="680" alt="Painel demonstrativo, com dados fictícios, de investimentos e prazos dos projetos" fetchpriority="high">
+        <img src="img/painel.svg" width="960" height="680" alt="Painel demonstrativo, com dados fictícios, de receita e pedidos de um e-commerce" fetchpriority="high">
       </div>
       <div class="telefone">
         <img src="img/tela-ios.jpg" width="780" height="1688" alt="Tela do treino do dia no Firme" fetchpriority="high">
       </div>
       <canvas class="objetos" aria-hidden="true"></canvas>
       <a class="entrada-app" href="#firme" aria-label="Explorar o treino no Firme"></a>
-      <a class="entrada-bi" href="#powerbi" aria-label="Explorar o painel de projetos"></a>
+      <a class="entrada-bi" href="#powerbi" aria-label="Explorar o painel de e-commerce"></a>
       <span class="orientacao-capa" aria-hidden="true"></span>
       <div class="controles controle-capa" hidden>
         <button type="button" class="alternar" aria-label="Pausar animação 3D" data-nome="animação 3D">
@@ -124,7 +124,7 @@
       </article>
       <article>
         <h3>Power BI</h3>
-        <p>Conectamos as fontes de dados da empresa, definimos os indicadores com sua equipe e criamos painéis para acompanhar custos, prazos e metas.</p>
+        <p>Integramos dados do seu negócio em painéis interativos. Neste exemplo de e-commerce, você pode comparar as vendas do site e do aplicativo.</p>
         <a href="#powerbi">Explorar o painel <span aria-hidden="true">↓</span></a>
       </article>
     </div>
@@ -266,18 +266,18 @@
   <section class="secao bi-secao" id="powerbi">
     <div class="wrap">
       <h2 class="bi-sr">Power BI</h2>
-<div class="bi-vis" role="group" aria-label="Carteira de projetos com dados fictícios. Filtre por ano e diretoria ou destaque um mês nos gráficos.">
+<div class="bi-vis" role="group" aria-label="Vendas de e-commerce com dados fictícios. Filtre por ano, canal e mês.">
 <div class="bi-palco">
 <div class="bi-cena"><div class="bi-escala"><div class="bi-grupo">
 <div class="bi-chao"></div><div class="bi-pe"></div><div class="bi-base"></div>
 <div class="bi-mon"><div class="bi-tela">
 <div class="bi-rel">
-<div class="bi-cab"><span class="bi-logo"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 13V8M8 13V3M13 13V6" fill="none" stroke="#fff" stroke-width="2.400" stroke-linecap="round"/></svg></span><strong>Power BI · Carteira de projetos</strong><small>Empresa Modelo S.A. · Dados fictícios</small><em>Valores em R$ milhões</em></div>
+<div class="bi-cab"><span class="bi-logo"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 13V8M8 13V3M13 13V6" fill="none" stroke="#fff" stroke-width="2.400" stroke-linecap="round"/></svg></span><strong>Power BI · E-commerce</strong><small>Loja de eletrônicos · Dados fictícios</small><em>Receita mensal em R$ milhões</em></div>
 <div class="bi-barra">
 <div class="bi-grp" role="group" aria-label="Filtro de ano"><span>Ano</span><button class="bi-chip" type="button" data-f="ano" data-v="0" aria-pressed="false">2025</button><button class="bi-chip" type="button" data-f="ano" data-v="1" aria-pressed="true">2026</button></div>
-<div class="bi-grp" role="group" aria-label="Filtro de diretoria"><span>Diretoria</span><button class="bi-chip" type="button" data-f="dir" data-v="0" aria-pressed="true">Todas</button><button class="bi-chip" type="button" data-f="dir" data-v="1" aria-pressed="false">Operações</button><button class="bi-chip" type="button" data-f="dir" data-v="2" aria-pressed="false">Expansão</button></div>
+<div class="bi-grp" role="group" aria-label="Filtro de canal de venda"><span>Canal</span><button class="bi-chip" type="button" data-f="canal" data-v="0" aria-pressed="true">Todos</button><button class="bi-chip" type="button" data-f="canal" data-v="1" aria-pressed="false">Site</button><button class="bi-chip" type="button" data-f="canal" data-v="2" aria-pressed="false">App</button></div>
 
-<div class="meses"><label for="mes">Mês</label><select id="mes" aria-label="Mês em destaque nos gráficos"><option value="-1">Ano inteiro</option><option value="0">Janeiro</option><option value="1">Fevereiro</option><option value="2">Março</option><option value="3">Abril</option><option value="4">Maio</option><option value="5">Junho</option><option value="6">Julho</option><option value="7">Agosto</option><option value="8">Setembro</option><option value="9">Outubro</option><option value="10">Novembro</option><option value="11">Dezembro</option></select>
+<div class="meses"><label for="mes">Mês</label><select id="mes" aria-label="Mês de referência"><option value="-1">Ano inteiro</option><option value="0">Janeiro</option><option value="1">Fevereiro</option><option value="2">Março</option><option value="3">Abril</option><option value="4">Maio</option><option value="5">Junho</option><option value="6">Julho</option><option value="7">Agosto</option><option value="8">Setembro</option><option value="9">Outubro</option><option value="10">Novembro</option><option value="11">Dezembro</option></select>
   <button type="button" class="bi-auto" aria-label="Pausar demonstração mensal" hidden>
     <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M3 2h3v12H3zm7 0h3v12h-3z"/></svg>
   </button>
@@ -285,12 +285,12 @@
 </div>
 <div class="bi-kpis" data-bi="kpis"><div class="bi-vaga"></div></div>
 <div class="bi-lin bi-l1">
-<div class="bi-card"><div class="bi-ct">Previsto x realizado por mês<span class="bi-lg"><span><i style="--c:#3b4fd8"></i>Previsto</span><span><i style="--c:#4fc1c6"></i>Realizado</span></span></div><div data-bi="col"></div></div>
-<div class="bi-card"><div class="bi-ct">Curva S do avanço físico<span class="bi-lg"><span><i class="bi-tr" style="--c:#3b4fd8"></i>Planejado</span><span><i class="bi-li" style="--c:#d99a00"></i>Realizado</span></span></div><div data-bi="curva"></div></div>
+<div class="bi-card"><div class="bi-ct">Receita por mês<span class="bi-lg"><span><i style="--c:#3b4fd8"></i>Meta</span><span><i style="--c:#4fc1c6"></i>Receita</span></span></div><div data-bi="col"></div></div>
+<div class="bi-card"><div class="bi-ct">Taxa de conversão<span class="bi-lg"><span><i class="bi-tr" style="--c:#3b4fd8"></i>Meta</span><span><i class="bi-li" style="--c:#d99a00"></i>Conversão</span></span></div><div data-bi="curva"></div></div>
 </div>
 <div class="bi-lin bi-l2">
-<div class="bi-card"><div class="bi-ct">Projetos por status</div><div class="bi-ros" data-bi="rosca"></div></div>
-<div class="bi-card"><div class="bi-ct">Maiores projetos</div><div data-bi="tab"></div></div>
+<div class="bi-card"><div class="bi-ct">Formas de pagamento</div><div class="bi-ros" data-bi="rosca"></div></div>
+<div class="bi-card"><div class="bi-ct">Top 5 produtos por receita</div><div data-bi="tab"></div></div>
 </div>
 </div>
 <div class="bi-brilho"></div>

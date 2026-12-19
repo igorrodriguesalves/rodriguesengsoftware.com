@@ -81,7 +81,7 @@
       if (x>=82 && x<574 && y>=350 && y<=630) {
         const mes = Math.floor((x-82)/41);
         const d = window.painelRodrigues.detalhe(mes);
-        return {tipo:'bi',mes,texto:d.mes+' · Realizado '+d.realizado};
+        return {tipo:'bi',mes,texto:d.mes+' · Receita '+d.receita};
       }
       return {tipo:'bi'};
     };
@@ -109,8 +109,8 @@
       ctx.font='bold 19px Arial';
       ctx.fillText(d.mes+' de 2026',left+13,411);
       ctx.font='17px Arial';
-      ctx.fillText('Previsto   '+d.previsto,left+13,440);
-      ctx.fillText('Realizado '+d.realizado,left+13,467);
+      ctx.fillText('Meta       '+d.meta,left+13,440);
+      ctx.fillText('Receita '+d.receita,left+13,467);
     }
 
     let ultimo = -1;
