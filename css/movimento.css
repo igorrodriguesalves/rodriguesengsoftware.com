@@ -1,0 +1,135 @@
+/* Os modelos WebGL ocupam a mesma área dos aparelhos sem WebGL.
+   A margem transparente preserva os cantos durante a rotação. */
+.vitrine .objetos {
+  position: absolute; top: -10%; left: -10%; width: 120%; height: 120%;
+  opacity: 0; pointer-events: none; filter: drop-shadow(0 20px 22px #030b2670);
+}
+.vitrine.modelos .objetos { opacity: 1 }
+.vitrine.modelos .tablet, .vitrine.modelos .telefone { visibility: hidden }
+.controles:not([hidden]) {
+  display: flex; align-items: center; justify-content: center;
+}
+.controles button {
+  display: grid; place-items: center; width: 44px; height: 44px;
+  position: relative; isolation: isolate; border-radius: 50%;
+}
+.controles button::before {
+  content: ""; position: absolute; inset: 4px; z-index: -1;
+  border-radius: inherit; background: #0b14330e; transition: background .2s;
+}
+.controles button:hover::before { background: #0b14331e }
+.controles .tocar, .controles.parado .pausa { display: none }
+.controles.parado .tocar { display: block }
+.controle-capa { position: absolute; bottom: -5%; right: 0; z-index: 2; color: white }
+.controle-capa button::before { background: #ffffff12; box-shadow: inset 0 0 0 1px #ffffff30 }
+.controle-capa button:hover::before { background: #ffffff30 }
+.app .link { margin-bottom: auto }
+.app { position: relative }
+.app .controles { position: absolute; left: 12px; bottom: 12px; z-index: 2; background: white; border-radius: 30px }
+.app .controles:not(:focus-within) { clip-path: inset(50%); pointer-events: none }
+.app .aparelho {
+  width: var(--f); height: calc(var(--f)*1.55); margin-top: 29px;
+  position: relative; isolation: isolate; container-type: inline-size;
+  border-radius: 16% 16% 0 0 / 10.33% 10.33% 0 0;
+  box-shadow: inset 0 0 0 1px #6a6b70, inset 0 0 0 2px #dadbdc, inset 0 0 0 4px #4c4c4a,
+              0 16px 40px #0a172437;
+  background: #080809;
+}
+.aparelho .visor {
+  position: absolute; inset: 4.4cqw 4.4cqw 0; overflow: hidden;
+  border-radius: 13% 13% 0 0 / 8% 8% 0 0; background: #202722;
+}
+.aparelho .visor::after {
+  content: ""; position: absolute; left: 36%; top: 2.5cqw; height: 8cqw;
+  width: 28%; border-radius: 24px; background: radial-gradient(circle at 84% 50%,#253150 2%,#090911 9%,#020205 12%);
+}
+.pagina { position: absolute; inset: 0; overflow: hidden; background: #d6eeea }
+.pagina img { display: block; width: 100%; height: auto }
+.pagina:not(.dia) { transform: translate3d(101%,0,0); box-shadow: -2px 0 14px #10192638 }
+.fisio .visor::after { width: 3.3cqw; height: 3.3cqw; top: 1.7cqw; left: calc(50% - 1.65cqw) }
+.fisio .pagina img { width: 125%; transform: translate(-10%,-28.6%) }
+.fisio .visor { background: #dbefea }
+.fisio .pagina { bottom: auto; height: 100%; background: #eaf4f2 }
+.fisio .pagina::after { content: ""; position: absolute; inset: auto 0 0; height: 5%; background: linear-gradient(transparent,#eaf4f2 69%) }
+.firme .pagina { background: #202722 }
+.firme .resumo { transform: translate3d(0,101%,0) }
+.firme .folha {
+  color: #231f1b; text-align: left; position: absolute; left: 5%; right: 5%; top: 40%;
+  background: linear-gradient(115deg,#f3ecda,#fffcef 52%,#ede8db);
+  transform: translate3d(0,180%,0); box-shadow: 0 6px 14px #09070255;
+  padding: 8cqw 5cqw 6cqw; border-radius: 1.2cqw; line-height: 1.25; font-weight: 570;
+}
+.fita {
+  position: absolute; width: 31%; height: 5.7cqw; top: -2.3cqw; left: 34%;
+  background: repeating-linear-gradient(90deg,#d9c9a2eb 0px,#e5d6b1eb 2px,#e8d8afeb 3px);
+  box-shadow: 0 .8cqw .9cqw #33291330; transform: rotate(-4deg);
+}
+.folha small { font-size: 3.6cqw; display: block; margin-bottom: 2cqw }
+.folha strong { font-size: 7.3cqw; letter-spacing: -.05em; font-weight: 800 }
+.serie, .marcas { display: flex; justify-content: space-between; align-items: center; margin-top: 4cqw }
+.serie { font-size: 4.4cqw }
+.serie b { color: #1749b9; border: .5cqw solid; border-radius: 50%; padding: 0 2cqw; transform: rotate(-5deg) }
+.marcas { gap: 1.4cqw; margin-block: 7cqw }
+.marcas i { position: relative; background: #ddd5c5; height: 1.8cqw; border-radius: 1cqw; flex: 1; overflow: hidden }
+.marcas i::after { content: ""; position: absolute; inset: 0; background: #2d382e; transform-origin: left; transform: scaleX(var(--feito,0)) }
+.registrar {
+  display: block; padding: 3.7cqw 0; font-size: 4.3cqw; background: linear-gradient(#ffe16b,#ffc914);
+  color: #211d17; font-weight: 770; text-align: center; text-transform: uppercase; letter-spacing: .02em;
+  transform: rotate(-1deg); box-shadow: 0 .7cqw 1cqw #4f300624;
+}
+.toque {
+  position: absolute; width: 9cqw; height: 9cqw; border: 2px solid white;
+  border-radius: 50%; background: #ffffff7d; box-shadow: 0 1px 6px #0b14334a, 0 0 0 1px #0b143325;
+  opacity: 0; pointer-events: none;
+}
+.toque::before {
+  content: ""; position: absolute; inset: -2px; border-radius: inherit;
+  border: 1px solid #fff; transform: scale(var(--onda,1)); opacity: var(--intensidade,1);
+}
+@media (max-width:760px) {
+  .controle-capa { bottom: -12%; right: -3% }
+  .vitrine .objetos { filter: drop-shadow(0 10px 10px #030b2666) }
+  .app .aparelho { --f: min(64vw,300px) }
+}
+
+/* Superfícies interativas da apresentação e dos aplicativos */
+.entrada-app,.entrada-bi { position: absolute; cursor: pointer; z-index: 1; border-radius: 10% }
+.entrada-app { inset: 18% 71% 0 0; transform: rotate(-7deg); z-index: 2 }
+.entrada-bi { inset: 9% 0 14% 14%; transform: rotate(4deg) }
+.modelos :is(.entrada-app,.entrada-bi) { cursor: inherit }
+.vitrine[data-alvo="app"],.vitrine[data-alvo="bi"] { cursor: pointer }
+.vitrine .controle-capa { z-index: 3 }
+.vitrine .orientacao-capa {
+  position: absolute; bottom: -4%; left: 34%; padding: 7px 11px; z-index: 3;
+  background: #09132fe3; color: white; border-radius: 8px;
+  font-size: clamp(12px,1vw,14px); font-weight: 500;
+  opacity: var(--realce,0); pointer-events: none; transition: opacity .2s;
+}
+.visor img { user-select:none; -webkit-user-drag:none }
+.pontos { position:absolute; inset:0; z-index:2 }
+.pontos button { position:absolute; border-radius: 10px; transition:background .16s,box-shadow .16s; min-height: 44px }
+.pontos button:is(:hover,:focus-visible) { background: #0ca49e12; box-shadow: inset 0 0 0 2px #01747391 }
+.firme .pontos button:is(:hover,:focus-visible) { background: #fff6da38; box-shadow: inset 0 0 0 2px #ffc91e }
+.pontos button:active { background: #12897b33; box-shadow: inset 0 0 0 3px #017473 }
+.firme .pontos button:active { background: #ffe76752 }
+.app .aparelho { transition: transform .22s ease-out }
+.app.manual .toque { visibility: hidden }
+.app.manual :is(.pagina,.folha,.marcas i::after) { transition: transform .4s cubic-bezier(.25,.7,.2,1),filter .3s }
+.app.manual .marcas i::after { transition-delay: calc(var(--i,0)*100ms) }
+.app.manual .marcas i:nth-child(2) { --i: 1 }
+.app.manual .marcas i:nth-child(3) { --i: 2 }
+.fisio .pagina::after { height: 6%; background: linear-gradient(transparent,#eaf4f2 44%) }
+.fisio .visor { border-radius: 10% 10% 0 0 / 6.1% 6.1% 0 0 }
+.toque { background: #44536a36; border-color: #fff; box-shadow: 0 1px 5px #09132f7a, 0 0 0 1px #0b143340 }
+.firme .toque { background: #fff5d496 }
+@media (max-width:760px) {
+  .vitrine .orientacao-capa { bottom:-12%;left:0;max-width:70%;line-height:1.25 }
+}
+/* As páginas simuladas deslizam dentro de uma máscara, sem rolagem interna. */
+.app, .app .visor, .app .pagina { overflow: clip; overflow-anchor: none }
+.app.manual .toque { visibility: hidden }
+.app .pontos button[hidden] { display: none }
+.pontos button:is([data-tela="evolucao"],[data-tela="agenda"],[data-tela="prontuario"]):not(:focus-visible):hover { background: transparent; box-shadow: none }
+@media (hover:hover) {
+  .pontos button[data-tela="prontuario"]:hover, .pontos button[data-tela="evolucao"]:hover { background: #12897b09 }
+}

@@ -1,6 +1,7 @@
 // Vista explodida de um app: camadas que se afastam e se juntam. Precisa do THREE r128 global.
 {
-const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const preferencia = matchMedia('(prefers-reduced-motion: reduce)');
+let calmo = preferencia.matches;
 const temGL = (() => { try { const c = document.createElement('canvas'); return !!(window.WebGLRenderingContext && (c.getContext('webgl') || c.getContext('experimental-webgl'))); } catch (e) { return false; } })();
 if (window.THREE && temGL && document.getElementById('palco-camadas')) {
   const T = THREE;
@@ -16,7 +17,7 @@ if (window.THREE && temGL && document.getElementById('palco-camadas')) {
   const tudo = new T.Group();
   cena.add(tudo);
 
-  const COR = { linha: 0xdfe7ff, agua: 0x4fc1c6, sol: 0xf7e463, brasa: 0xe8452c, azul: 0x3b4fd8 };
+  const COR = { linha: 0xdfe7ff, agua: 0x54b6ff, sol: 0x99ccff, brasa: 0x007aff, azul: 0x3b4fd8 };
   const mat = (c, o) => new T.LineBasicMaterial({ color: c, transparent: true, opacity: o });
   const seg = (pts, m) => new T.LineSegments(new T.BufferGeometry().setFromPoints(pts), m);
   const v = (x, y, z) => new T.Vector3(x, y, z);
@@ -35,7 +36,7 @@ if (window.THREE && temGL && document.getElementById('palco-camadas')) {
     return pts;
   }
   function placa(w, d) {
-    const m = new T.Mesh(new T.PlaneGeometry(w, d), new T.MeshBasicMaterial({ color: 0x6f86ff, transparent: true, opacity: 0.07, side: T.DoubleSide, depthWrite: false }));
+    const m = new T.Mesh(new T.PlaneGeometry(w, d), new T.MeshBasicMaterial({ color: 0x4087eb, transparent: true, opacity: 0.07, side: T.DoubleSide, depthWrite: false }));
     m.rotation.x = -Math.PI / 2;
     return m;
   }
@@ -109,14 +110,13 @@ if (window.THREE && temGL && document.getElementById('palco-camadas')) {
   const rotulos = camadas.map((c, i) => {
     const el = document.createElement('span');
     el.className = 'rotulo';
-    el.innerHTML = c.nome + ' <i>' + ['o que a pessoa toca', 'como o app decide', 'onde tudo conversa', 'o que fica guardado'][i] + '</i>';
-    el.style.color = ['#4fc1c6', '#eef2ff', '#f7e463', '#4fc1c6'][i];
+    el.textContent = c.nome;
     palco.appendChild(el);
     return el;
   });
 
   let mx = 0, my = 0, ver = true, t0 = performance.now();
-  palco.addEventListener('pointermove', e => { const b = palco.getBoundingClientRect(); mx = (e.clientX - b.left) / b.width - 0.5; my = (e.clientY - b.top) / b.height - 0.5; });
+  palco.addEventListener('pointermove', e => { if (calmo || e.pointerType === 'touch') return; const b = palco.getBoundingClientRect(); mx = (e.clientX - b.left) / b.width - 0.5; my = (e.clientY - b.top) / b.height - 0.5; });
   palco.addEventListener('pointerleave', () => { mx = 0; my = 0; });
 
   function medir() {
@@ -127,7 +127,7 @@ if (window.THREE && temGL && document.getElementById('palco-camadas')) {
     tudo.position.x = w < 460 ? -0.6 : -0.8;
     cam.updateProjectionMatrix();
   }
-  const ro = new ResizeObserver(medir);
+  const ro = new ResizeObserver(() => { medir(); if (calmo) quadro(0); });
   ro.observe(palco);
   medir();
 
@@ -147,6 +147,7 @@ if (window.THREE && temGL && document.getElementById('palco-camadas')) {
     tudo.rotation.y = -0.35 + Math.sin(t * 0.18) * 0.18 + mx * 0.5;
     tudo.rotation.x = my * 0.18;
     r.render(cena, cam);
+    palco.classList.add("pronto");
     const w = palco.clientWidth, h = palco.clientHeight;
     camadas.forEach((c, i) => {
       tmp.set(W / 2 + 0.15, 0, -D / 2 + 0.3);
@@ -157,8 +158,26 @@ if (window.THREE && temGL && document.getElementById('palco-camadas')) {
     });
   }
   let pedido = 0;
-  function laco(agora) { quadro(agora); if (ver && !calmo) pedido = requestAnimationFrame(laco); }
+  function laco(agora) { quadro(agora); if (ver && !calmo && !document.hidden) pedido = requestAnimationFrame(laco); }
   const io = new IntersectionObserver(es => { ver = es[0].isIntersecting; cancelAnimationFrame(pedido); if (ver) pedido = requestAnimationFrame(laco); });
+  document.addEventListener("visibilitychange", () => {
+    cancelAnimationFrame(pedido);
+    if (ver && !document.hidden) pedido = requestAnimationFrame(laco);
+  });
+  preferencia.addEventListener('change', () => {
+    calmo = preferencia.matches;
+    mx = my = 0;
+    cancelAnimationFrame(pedido);
+    if (ver && !document.hidden) pedido = requestAnimationFrame(laco);
+  });
+  tela.addEventListener('webglcontextlost', () => {
+    cancelAnimationFrame(pedido);
+    io.disconnect();
+    ro.disconnect();
+    ver = false;
+    palco.classList.remove('pronto');
+    rotulos.forEach(el => el.remove());
+  });
   io.observe(palco);
   quadro(calmo ? 0 : t0 + 2600);
 }
